@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мәзір - Асхана & Дәм</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1><i class="fas fa-utensils"></i> Асхана & Дәм</h1>
+                <p>Ұлттық тағамдар мейрамханасы</p>
+            </div>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Басты бет</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> Біз туралы</a></li>
+                <li><a href="menu.html" class="active"><i class="fas fa-utensil-spoon"></i> Мәзір</a></li>
+                <li><a href="pricing.html"><i class="fas fa-tag"></i> Бағалар</a></li>
+                <li><a href="order.html"><i class="fas fa-shopping-cart"></i> Тапсырыс</a></li>
+                <li><a href="contact.html"><i class="fas fa-phone"></i> Байланыс</a></li>
+            </ul>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-basket"></i>
+                <span id="cartCount">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Біздің мәзір</h1>
+                <p>50+ ұлттық тағамдар түрі</p>
+            </div>
+        </section>
+
+        <section class="menu-full">
+            <div class="container">
+                <!-- Категориялар -->
+                <div class="menu-categories">
+                    <button class="category-btn active" data-category="all">Барлығы</button>
+                    <button class="category-btn" data-category="meat">Ет тағамдары</button>
+                    <button class="category-btn" data-category="dough">Қамыр тағамдары</button>
+                    <button class="category-btn" data-category="soup">Сорпалар</button>
+                    <button class="category-btn" data-category="drinks">Сусындар</button>
+                    <button class="category-btn" data-category="dessert">Тәттілер</button>
+                    <button class="category-btn" data-category="salad">Салаттар</button>
+                </div>
+
+                <!-- Іздеу және фильтр -->
+                <div class="menu-filters">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Тағам іздеу...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="sort-box">
+                        <select id="sortSelect">
+                            <option value="default">Әдепкі бойынша</option>
+                            <option value="price-asc">Бағасы бойынша: арзан → қымбат</option>
+                            <option value="price-desc">Бағасы бойынша: қымбат → арзан</option>
+                            <option value="name-asc">Атауы бойынша: А-Я</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Мәзір торы -->
+                <div class="menu-grid" id="menuGrid">
+                    <!-- Ет тағамдары -->
+                    <div class="menu-item" data-category="meat" data-name="Бесбармақ" data-price="2500">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400" alt="Бесбармақ">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Бесбармақ</h3>
+                                <span class="menu-price">2 500 ₸</span>
+                            </div>
+                            <p>Дәстүрлі қазақша ет тағамы. Қой еті, жылқы еті, жұқа жайма, сорпа</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Бесбармақ" data-price="2500">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="meat" data-name="Қуырдақ" data-price="2200">
+                        <img src="https://images.unsplash.com/photo-1596375265099-32b5b9d1ff4f?w=400" alt="Қуырдақ">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Қуырдақ</h3>
+                                <span class="menu-price">2 200 ₸</span>
+                            </div>
+                            <p>Қуырылған ет, картоп, пияз, қызанақ соусы</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Қуырдақ" data-price="2200">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="meat" data-name="Кәуап" data-price="1800">
+                        <img src="https://images.unsplash.com/photo-1596375265099-32b5b9d1ff4f?w=400" alt="Кәуап">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Кәуап</h3>
+                                <span class="menu-price">1 800 ₸</span>
+                            </div>
+                            <p>Шашлык, маринадталған ет, қызметі көкөніспен</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Кәуап" data-price="1800">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="meat" data-name="Сүр ет" data-price="2800">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400" alt="Сүр ет">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Сүр ет</h3>
+                                <span class="menu-price">2 800 ₸</span>
+                            </div>
+                            <p>Тұздалған және кептірілген жылқы еті</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Сүр ет" data-price="2800">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Қамыр тағамдары -->
+                    <div class="menu-item" data-category="dough" data-name="Мәнті" data-price="1800">
+                        <img src="https://images.unsplash.com/photo-1569058242567-0552219a1f8e?w=400" alt="Мәнті">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Мәнті</h3>
+                                <span class="menu-price">1 800 ₸</span>
+                            </div>
+                            <p>Буға пісірілген етті тұшпара (5 дана)</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Мәнті" data-price="1800">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="dough" data-name="Бауырсақ" data-price="800">
+                        <img src="https://images.unsplash.com/photo-1596375265099-32b5b9d1ff4f?w=400" alt="Бауырсақ">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Бауырсақ</h3>
+                                <span class="menu-price">800 ₸</span>
+                            </div>
+                            <p>Майға қуырылған қамыр (10 дана)</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Бауырсақ" data-price="800">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="dough" data-name="Самса" data-price="600">
+                        <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=400" alt="Самса">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Самса</h3>
+                                <span class="menu-price">600 ₸</span>
+                            </div>
+                            <p>Тандырда пісірілген етті самса</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Самса" data-price="600">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="dough" data-name="Шелпек" data-price="400">
+                        <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=400" alt="Шелпек">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Шелпек</h3>
+                                <span class="menu-price">400 ₸</span>
+                            </div>
+                            <p>Табада қуырылған жұқа нан</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Шелпек" data-price="400">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Сорпалар -->
+                    <div class="menu-item" data-category="soup" data-name="Сорпа" data-price="1200">
+                        <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400" alt="Сорпа">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Ет сорпа</h3>
+                                <span class="menu-price">1 200 ₸</span>
+                            </div>
+                            <p>Қой етінен жасалған хош иісті сорпа</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Ет сорпа" data-price="1200">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="soup" data-name="Кеспе көже" data-price="1300">
+                        <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400" alt="Кеспе көже">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Кеспе көже</h3>
+                                <span class="menu-price">1 300 ₸</span>
+                            </div>
+                            <p>Қолдан жасалған кеспе қосылған сорпа</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Кеспе көже" data-price="1300">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Сусындар -->
+                    <div class="menu-item" data-category="drinks" data-name="Қымыз" data-price="500">
+                        <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400" alt="Қымыз">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Қымыз</h3>
+                                <span class="menu-price">500 ₸</span>
+                            </div>
+                            <p>Биеден сауылған пайдалы сусын</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Қымыз" data-price="500">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="drinks" data-name="Шұбат" data-price="500">
+                        <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400" alt="Шұбат">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Шұбат</h3>
+                                <span class="menu-price">500 ₸</span>
+                            </div>
+                            <p>Түйеден сауылған емдік сусын</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Шұбат" data-price="500">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item" data-category="drinks" data-name="Шай" data-price="300">
+                        <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400" alt="Шай">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Шай</h3>
+                                <span class="menu-price">300 ₸</span>
+                            </div>
+                            <p>Ыстық шай, қант, лимон</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Шай" data-price="300">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Тәттілер -->
+                    <div class="menu-item" data-category="dessert" data-name="Шекер қант" data-price="400">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400" alt="Шекер қант">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Шекер қант</h3>
+                                <span class="menu-price">400 ₸</span>
+                            </div>
+                            <p>Қатқан қант, шәй ішудің сүйікті тәттісі</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Шекер қант" data-price="400">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Салаттар -->
+                    <div class="menu-item" data-category="salad" data-name="Қазақша салат" data-price="900">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400" alt="Салат">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Қазақша салат</h3>
+                                <span class="menu-price">900 ₸</span>
+                            </div>
+                            <p>Қызанақ, қияр, пияз, көкөністер, майонез</p>
+                            <div class="menu-item-actions">
+                                <div class="quantity-selector">
+                                    <button class="qty-minus">-</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-plus">+</button>
+                                </div>
+                                <button class="add-to-cart-btn" data-name="Қазақша салат" data-price="900">Себетке ➕</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Жүктеу батырмасы -->
+                <div class="load-more">
+                    <button class="btn btn-outline" id="loadMoreBtn">Тағы көру +</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Асхана & Дәм</h3>
+                    <p>Қазақтың ұлттық тағамдарын дәріптейтін мейрамхана</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Сілтемелер</h3>
+                    <ul>
+                        <li><a href="index.html">Басты бет</a></li>
+                        <li><a href="about.html">Біз туралы</a></li>
+                        <li><a href="menu.html">Мәзір</a></li>
+                        <li><a href="contact.html">Байланыс</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Байланыс</h3>
+                    <p><i class="fas fa-phone"></i> +7 (727) 987-65-43</p>
+                    <p><i class="fas fa-envelope"></i> info@ashanadam.kz</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

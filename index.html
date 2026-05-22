@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Асхана & Дәм - Ұлттық тағамдар</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1><i class="fas fa-utensils"></i> Асхана & Дәм</h1>
+                <p>Ұлттық тағамдар мейрамханасы</p>
+            </div>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Басты бет</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> Біз туралы</a></li>
+                <li><a href="menu.html"><i class="fas fa-utensil-spoon"></i> Мәзір</a></li>
+                <li><a href="pricing.html"><i class="fas fa-tag"></i> Бағалар</a></li>
+                <li><a href="order.html"><i class="fas fa-shopping-cart"></i> Тапсырыс</a></li>
+                <li><a href="contact.html"><i class="fas fa-phone"></i> Байланыс</a></li>
+            </ul>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-basket"></i>
+                <span id="cartCount">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero бөлімі -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Нағыз қазақша дәм</h2>
+                <p>Қонақжайлылық пен дәстүрлі тағамдар бізде ұштасады</p>
+                <div class="hero-buttons">
+                    <a href="menu.html" class="btn btn-primary"><i class="fas fa-utensils"></i> Мәзірді көру</a>
+                    <a href="order.html" class="btn btn-outline"><i class="fas fa-truck"></i> Тапсырыс беру</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ерекшеліктер -->
+        <section class="features">
+            <div class="container">
+                <h2>Неліктен біз?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-leaf"></i>
+                        <h3>Табиғи өнімдер</h3>
+                        <p>Тек қана фермерлік таза өнімдер</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Жылдам жеткізу</h3>
+                        <p>40-60 минутта тегін жеткізу</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-chef-hat"></i>
+                        <h3>Тәжірибелі шеберлер</h3>
+                        <p>Ұлттық тағамдардың шеберлері</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <h3>Қолжетімді бағалар</h3>
+                        <p>Сапалы қызмет, қолжетімді баға</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ұсыныстар -->
+        <section class="recommended">
+            <div class="container">
+                <h2>Бүгінгі ұсыныстар</h2>
+                <div class="menu-slider">
+                    <div class="slider-container">
+                        <div class="menu-card">
+                            <img src="https://tengrinews.kz/story/beshbarmak-besbarmak-et-kazaktyin-ulttyik-tagamyi-kalay-460242/" alt="Бесбармақ">
+                            <span class="badge">Популярлы</span>
+                            <h3>Бесбармақ</h3>
+                            <p>Дәстүрлі қазақша ет тағамы</p>
+                            <div class="price">2 500 ₸</div>
+                            <button class="add-to-cart" data-name="Бесбармақ" data-price="2500">Себетке қосу</button>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1569058242567-0552219a1f8e?w=400" alt="Мәнті">
+                            <span class="badge">Жаңа</span>
+                            <h3>Мәнті</h3>
+                            <p>Буға пісірілген етті тұшпара</p>
+                            <div class="price">1 800 ₸</div>
+                            <button class="add-to-cart" data-name="Мәнті" data-price="1800">Себетке қосу</button>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1596375265099-32b5b9d1ff4f?w=400" alt="Бауырсақ">
+                            <h3>Бауырсақ</h3>
+                            <p>Қазақтың ұлттық тоқашы</p>
+                            <div class="price">800 ₸</div>
+                            <button class="add-to-cart" data-name="Бауырсақ" data-price="800">Себетке қосу</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Статистика -->
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="10">0</div>
+                        <div class="stat-label">+ жыл тәжірибе</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="50">0</div>
+                        <div class="stat-label">+ ұлттық тағам</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="5000">0</div>
+                        <div class="stat-label">+ қанағаттанған қонақ</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="100">0</div>
+                        <div class="stat-label">% сапа кепілдігі</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Артықшылықтар -->
+        <section class="advantages">
+            <div class="container">
+                <div class="advantages-content">
+                    <div class="advantages-text">
+                        <h2>Біздің артықшылықтарымыз</h2>
+                        <div class="advantage-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h3>Сапалы қызмет көрсету</h3>
+                                <p>Тапсырысыңызды қабылдағаннан бастап жеткізгенге дейін бақылау</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h3>Жеңілдіктер және акциялар</h3>
+                                <p>Тұрақты клиенттерге арнайы жеңілдіктер</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h3>Қауіпсіз төлем</h3>
+                                <p>Картамен және Kaspi арқылы қауіпсіз төлем</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="advantages-image">
+                        <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=500" alt="Мейрамхана">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Асхана & Дәм</h3>
+                    <p>Қазақтың ұлттық тағамдарын дәріптейтін мейрамхана</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Жылдам сілтемелер</h3>
+                    <ul>
+                        <li><a href="index.html">Басты бет</a></li>
+                        <li><a href="about.html">Біз туралы</a></li>
+                        <li><a href="menu.html">Мәзір</a></li>
+    
+                        <li><a href="order.html">Тапсырыс</a></li>
+                        <li><a href="contact.html">Байланыс</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Байланыс</h3>
+                    <p><i class="fas fa-phone"></i> +7 (727) 987-65-43</p>
+                    <p><i class="fas fa-envelope"></i> info@ashanadam.kz</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Алматы қ., Абай даңғылы 45</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Жұмыс уақыты</h3>
+                    <p>Дүйсенбі - Жексенбі</p>
+                    <p>09:00 - 23:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 «Асхана & Дәм». Барлық құқықтар қорғалған.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тапсырыс беру - Асхана & Дәм</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1><i class="fas fa-utensils"></i> Асхана & Дәм</h1>
+                <p>Ұлттық тағамдар мейрамханасы</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Басты бет</a></li>
+                <li><a href="about.html">Біз туралы</a></li>
+                <li><a href="menu.html">Мәзір</a></li>
+                <li><a href="order.html" class="active">Тапсырыс</a></li>
+                <li><a href="contact.html">Байланыс</a></li>
+            </ul>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-basket"></i>
+                <span id="cartCount">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Тапсырыс беру</h1>
+                <p>Тағам таңдап, үйіңізге жеткізуді тапсырыңыз</p>
+            </div>
+        </section>
+
+        <section class="order-page">
+            <div class="container">
+                <div class="order-wrapper">
+                    <!-- Себет -->
+                    <div class="cart-section">
+                        <h2><i class="fas fa-shopping-cart"></i> Сіздің тапсырысыңыз</h2>
+                        <div id="cartItems" class="cart-items">
+                            <div class="empty-cart">
+                                <i class="fas fa-shopping-basket"></i>
+                                <p>Себет бос</p>
+                                <a href="menu.html" class="btn btn-primary">Мәзірге өту</a>
+                            </div>
+                        </div>
+                        <div class="cart-total">
+                            <div class="cart-total-row">
+                                <span>Қосымша:</span>
+                                <span id="subtotal">0 ₸</span>
+                            </div>
+                            <div class="cart-total-row">
+                                <span>Жеткізу:</span>
+                                <span><span id="deliveryFee">0</span> ₸</span>
+                            </div>
+                            <div class="cart-total-row total">
+                                <span>Барлығы:</span>
+                                <span id="totalAmount">0 ₸</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Тапсырыс формасы -->
+                    <div class="order-form-section">
+                        <h2><i class="fas fa-user-check"></i> Мәліметтеріңіз</h2>
+                        <form id="orderForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label><i class="fas fa-user"></i> Аты-жөніңіз *</label>
+                                    <input type="text" id="fullName" placeholder="Мысалы: Асан Асанов" required>
+                                </div>
+                                <div class="form-group">
+                                    <label><i class="fas fa-phone"></i> Телефон *</label>
+                                    <input type="tel" id="phone" placeholder="+7 777 123 4567" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-map-marker-alt"></i> Мекен-жайыңыз *</label>
+                                <input type="text" id="address" placeholder="Қала, көше, үй, пәтер" required>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-calendar"></i> Жеткізу уақыты</label>
+                                <input type="datetime-local" id="deliveryTime">
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-comment"></i> Қосымша ақпарат</label>
+                                <textarea id="notes" rows="3" placeholder="Арнайы тілектеріңіз..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-credit-card"></i> Төлем әдісі *</label>
+                                <div class="payment-methods">
+                                    <label class="payment-option">
+                                        <input type="radio" name="payment" value="card" required>
+                                        <span><i class="fab fa-cc-visa"></i> Банк картасы</span>
+                                    </label>
+                                    <label class="payment-option">
+                                        <input type="radio" name="payment" value="kaspi" required>
+                                        <span><i class="fas fa-building"></i> Kaspi.kz</span>
+                                    </label>
+                                    <label class="payment-option">
+                                        <input type="radio" name="payment" value="cash" required>
+                                        <span><i class="fas fa-money-bill"></i> Қолма-қол</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="promo-code">
+                                <input type="text" id="promoCode" placeholder="Промо-код енгізіңіз">
+                                <button type="button" id="applyPromoBtn" class="btn-small">Қолдану</button>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-order-btn">
+                                <i class="fas fa-check-circle"></i> Тапсырысты растау
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Төлем модалы -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 «Асхана & Дәм». Барлық құқықтар қорғалған.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
